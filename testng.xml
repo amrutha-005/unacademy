@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Unacademy Public + Dummy Payment Suite" parallel="false">
+
+    <listeners>
+        <listener class-name="utils.ExtentTestListener"/>
+    </listeners>
+
+    <test name="Public Smoke">
+        <classes>
+            <class name="tests.GoalSmokeTest"/>
+            <class name="tests.EducatorsTest"/>
+            <class name="tests.SubscriptionPlanTest"/>
+        </classes>
+    </test>
+
+    <test name="Payment Matrix - Dummy Stub">
+        <classes>
+            <class name="tests.PaymentMatrixTest"/>
+        </classes>
+    </test>
+
+</suite>

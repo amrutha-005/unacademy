@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Unacademy Authorized Authenticated Suite" parallel="false">
+  <listeners>
+    <listener class-name="utils.ExtentTestListener"/>
+  </listeners>
+  <test name="Authenticated E2E">
+    <classes>
+      <class name="tests.AuthenticatedSubscriptionE2ETest"/>
+    </classes>
+  </test>
+  <test name="Subscription Lifecycle">
+    <classes>
+      <class name="tests.SubscriptionLifecycleTest"/>
+    </classes>
+  </test>
+</suite>

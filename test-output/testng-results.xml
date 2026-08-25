@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-24T16:35:44 IST" name="Unacademy Public + Dummy Payment Suite" finished-at="2026-08-24T16:38:06 IST" duration-ms="141862">
+    <groups>
+    </groups>
+    <test started-at="2026-08-24T16:35:44 IST" name="Public Smoke" finished-at="2026-08-24T16:37:35 IST" duration-ms="111105">
+      <class name="tests.EducatorsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.EducatorsTest@51891008]" started-at="2026-08-24T16:37:04 IST" name="setUp" finished-at="2026-08-24T16:37:07 IST" duration-ms="3270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="educatorsPageLoadsAndScrolls()[pri:0, instance:tests.EducatorsTest@51891008]" started-at="2026-08-24T16:37:07 IST" name="educatorsPageLoadsAndScrolls" finished-at="2026-08-24T16:37:18 IST" duration-ms="10804" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- educatorsPageLoadsAndScrolls -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.EducatorsTest@51891008]" started-at="2026-08-24T16:37:18 IST" name="tearDown" finished-at="2026-08-24T16:37:19 IST" duration-ms="1365" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=educatorsPageLoadsAndScrolls status=SUCCESS method=EducatorsTest.educatorsPageLoadsAndScrolls()[pri:0, instance:tests.EducatorsTest@51891008] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.EducatorsTest -->
+      <class name="tests.SubscriptionPlanTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SubscriptionPlanTest@2f953efd]" started-at="2026-08-24T16:37:19 IST" name="setUp" finished-at="2026-08-24T16:37:22 IST" duration-ms="3019" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="subscriptionPlansAreDisplayed()[pri:0, instance:tests.SubscriptionPlanTest@2f953efd]" started-at="2026-08-24T16:37:22 IST" name="subscriptionPlansAreDisplayed" description="Verify Plus, Iconic and Iconic Pro subscription plans" finished-at="2026-08-24T16:37:34 IST" duration-ms="11880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- subscriptionPlansAreDisplayed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.SubscriptionPlanTest@2f953efd]" started-at="2026-08-24T16:37:34 IST" name="tearDown" finished-at="2026-08-24T16:37:35 IST" duration-ms="973" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=subscriptionPlansAreDisplayed status=SUCCESS method=SubscriptionPlanTest.subscriptionPlansAreDisplayed()[pri:0, instance:tests.SubscriptionPlanTest@2f953efd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SubscriptionPlanTest -->
+      <class name="tests.GoalSmokeTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.GoalSmokeTest@23f5b5dc]" started-at="2026-08-24T16:35:44 IST" name="setUp" finished-at="2026-08-24T16:36:54 IST" duration-ms="70009" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="goalPageAndBatchesLoad()[pri:0, instance:tests.GoalSmokeTest@23f5b5dc]" started-at="2026-08-24T16:36:54 IST" name="goalPageAndBatchesLoad" finished-at="2026-08-24T16:37:01 IST" duration-ms="6918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goalPageAndBatchesLoad -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.GoalSmokeTest@23f5b5dc]" started-at="2026-08-24T16:37:01 IST" name="tearDown" finished-at="2026-08-24T16:37:04 IST" duration-ms="2785" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=goalPageAndBatchesLoad status=SUCCESS method=GoalSmokeTest.goalPageAndBatchesLoad()[pri:0, instance:tests.GoalSmokeTest@23f5b5dc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.GoalSmokeTest -->
+    </test> <!-- Public Smoke -->
+    <test started-at="2026-08-24T16:37:35 IST" name="Payment Matrix - Dummy Stub" finished-at="2026-08-24T16:38:06 IST" duration-ms="30218">
+      <class name="tests.PaymentMatrixTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:35 IST" name="setUp" finished-at="2026-08-24T16:37:38 IST" duration-ms="2656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:38 IST" name="paymentScenario" data-provider="payments" finished-at="2026-08-24T16:37:39 IST" duration-ms="897" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC062_UPI]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[UPI]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[SUCCESS]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentScenario -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:39 IST" name="tearDown" finished-at="2026-08-24T16:37:40 IST" duration-ms="688" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=paymentScenario status=SUCCESS method=PaymentMatrixTest.paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:40 IST" name="setUp" finished-at="2026-08-24T16:37:42 IST" duration-ms="2752" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:42 IST" name="paymentScenario" data-provider="payments" finished-at="2026-08-24T16:37:43 IST" duration-ms="910" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC063_DebitCard]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[DEBIT_CARD]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[SUCCESS]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentScenario -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:43 IST" name="tearDown" finished-at="2026-08-24T16:37:44 IST" duration-ms="499" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=paymentScenario status=SUCCESS method=PaymentMatrixTest.paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:44 IST" name="setUp" finished-at="2026-08-24T16:37:47 IST" duration-ms="2713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:47 IST" name="paymentScenario" data-provider="payments" finished-at="2026-08-24T16:37:47 IST" duration-ms="919" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC064_CreditCard]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[CREDIT_CARD]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[SUCCESS]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentScenario -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:47 IST" name="tearDown" finished-at="2026-08-24T16:37:48 IST" duration-ms="730" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=paymentScenario status=SUCCESS method=PaymentMatrixTest.paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:48 IST" name="setUp" finished-at="2026-08-24T16:37:52 IST" duration-ms="3323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:52 IST" name="paymentScenario" data-provider="payments" finished-at="2026-08-24T16:37:52 IST" duration-ms="933" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC065_NetBanking]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[NET_BANKING]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[SUCCESS]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentScenario -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:52 IST" name="tearDown" finished-at="2026-08-24T16:37:53 IST" duration-ms="515" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=paymentScenario status=SUCCESS method=PaymentMatrixTest.paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:53 IST" name="setUp" finished-at="2026-08-24T16:37:56 IST" duration-ms="2781" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:56 IST" name="paymentScenario" data-provider="payments" finished-at="2026-08-24T16:37:57 IST" duration-ms="894" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC066_InvalidCard]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[INVALID_CARD]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[INVALID_DETAILS]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentScenario -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:57 IST" name="tearDown" finished-at="2026-08-24T16:37:57 IST" duration-ms="453" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=paymentScenario status=SUCCESS method=PaymentMatrixTest.paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:37:57 IST" name="setUp" finished-at="2026-08-24T16:38:00 IST" duration-ms="2778" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:38:00 IST" name="paymentScenario" data-provider="payments" finished-at="2026-08-24T16:38:01 IST" duration-ms="933" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC067_InsufficientBalance]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[INSUFFICIENT_FUNDS]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[INSUFFICIENT_FUNDS]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentScenario -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:38:01 IST" name="tearDown" finished-at="2026-08-24T16:38:01 IST" duration-ms="587" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=paymentScenario status=SUCCESS method=PaymentMatrixTest.paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:38:01 IST" name="setUp" finished-at="2026-08-24T16:38:04 IST" duration-ms="2839" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:38:04 IST" name="paymentScenario" data-provider="payments" finished-at="2026-08-24T16:38:05 IST" duration-ms="896" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC068_NetworkInterruption]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[NETWORK_FAILURE]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[NETWORK_FAILURE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentScenario -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd]" started-at="2026-08-24T16:38:05 IST" name="tearDown" finished-at="2026-08-24T16:38:06 IST" duration-ms="493" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=paymentScenario status=SUCCESS method=PaymentMatrixTest.paymentScenario(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PaymentMatrixTest@53f3bdbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.PaymentMatrixTest -->
+    </test> <!-- Payment Matrix - Dummy Stub -->
+  </suite> <!-- Unacademy Public + Dummy Payment Suite -->
+</testng-results>
